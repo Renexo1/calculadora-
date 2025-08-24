@@ -1,0 +1,42 @@
+body {
+    background-color: darkgoldenrod;
+    font-family:"Lucida Console", "sans-serif";
+    height: 1000px;
+    width: 25%;
+}
+
+.calculadora {
+    background-color: slategrey;
+    width: 300px;
+    border: 15px solid ;
+    padding: 50px;
+    margin: 20px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(5, 5px);
+    gap: 50px;
+}
+
+button {
+    background-color: cornflowerblue;
+    width: 50px;
+    padding: 10px;
+    margin: auto;
+}
+
+.historial {
+    background-color: burlywood;
+    height: 100px;
+    overflow-y: auto;
+    padding: 5px;
+}
+
+.pantalla {
+    width: auto;
+    height: 100px;
+    padding: 20px;
+    margin: 15px;
+    border: 20px;
+}
